@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak | Pesona Belitung</title>
+  <meta name="description" content="Hubungi Pesona Belitung Tour untuk konsultasi paket wisata, pertanyaan, atau reservasi perjalanan ke Pulau Belitung." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__brand-mark" aria-hidden="true"></span>
+        Pesona Belitung
+      </a>
+
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="destinasi.html">Destinasi</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="reservasi.html">Reservasi</a>
+        <a href="kontak.html" class="navbar__cta">Kontak</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO HALAMAN ===================== -->
+  <section class="section" style="padding-block: var(--space-xl) var(--space-lg);">
+    <div class="container">
+      <p class="eyebrow">Hubungi Kami</p>
+      <h1 class="section-title">Mari Rencanakan Perjalananmu</h1>
+      <p class="section-lead">
+        Ada pertanyaan seputar paket tour, jadwal keberangkatan, atau ingin membuat itinerary khusus?
+        Isi formulir di bawah ini atau hubungi kami langsung melalui media sosial.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ===================== FORM & INFO KONTAK ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--2" style="gap: var(--space-xl); align-items:start;">
+
+        <!-- FORM -->
+        <div>
+          <h2 class="section-title" style="font-size:var(--fs-xl); margin-bottom:1.5rem;">Kirim Pesan</h2>
+
+          <form id="contact-form" class="form" novalidate>
+            <div class="form-field">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap Anda" autocomplete="name" />
+              <span class="form-field__error">Nama wajib diisi.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" autocomplete="email" />
+              <span class="form-field__error">Masukkan alamat email yang valid.</span>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" placeholder="Ceritakan rencana perjalanan atau pertanyaan Anda..."></textarea>
+              <span class="form-field__error">Pesan wajib diisi.</span>
+            </div>
+
+            <div class="form-status" role="alert"></div>
+
+            <button type="submit" class="btn btn--primary" style="justify-self:start;">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- INFO KONTAK -->
+        <div>
+          <h2 class="section-title" style="font-size:var(--fs-xl); margin-bottom:1.5rem;">Informasi Kontak</h2>
+
+          <ul style="display:grid; gap:1.25rem; margin-bottom:2rem;">
+            <li>
+              <p class="card__tag">Email</p>
+              <a href="mailto:halo@pesonabelitung.id" style="font-weight:600; color:var(--ocean-deep-dark);">halo@pesonabelitung.id</a>
+            </li>
+            <li>
+              <p class="card__tag">Telepon / WhatsApp</p>
+              <a href="tel:+6281234567890" style="font-weight:600; color:var(--ocean-deep-dark);">+62 812-3456-7890</a>
+            </li>
+            <li>
+              <p class="card__tag">Alamat</p>
+              <p style="font-weight:600; color:var(--ocean-deep-dark);">Jl. Tanjung Pandan No. 21, Belitung, Kep. Bangka Belitung</p>
+            </li>
+          </ul>
+
+          <p class="card__tag" style="margin-bottom:0.75rem;">Ikuti Kami</p>
+          <div class="footer__social" style="margin-bottom:2rem;">
+            <a href="https://instagram.com" aria-label="Instagram Pesona Belitung" target="_blank" rel="noopener"
+               style="border-color:var(--ocean-deep); color:var(--ocean-deep-dark);">IG</a>
+            <a href="https://facebook.com" aria-label="Facebook Pesona Belitung" target="_blank" rel="noopener"
+               style="border-color:var(--ocean-deep); color:var(--ocean-deep-dark);">FB</a>
+            <a href="https://wa.me/6281234567890" aria-label="WhatsApp Pesona Belitung" target="_blank" rel="noopener"
+               style="border-color:var(--ocean-deep); color:var(--ocean-deep-dark);">WA</a>
+            <a href="https://youtube.com" aria-label="YouTube Pesona Belitung" target="_blank" rel="noopener"
+               style="border-color:var(--ocean-deep); color:var(--ocean-deep-dark);">YT</a>
+          </div>
+
+          <div class="table-wrap" style="padding:0;">
+            <iframe
+              title="Peta lokasi Pesona Belitung Tour"
+              src="https://www.google.com/maps?q=Tanjung%20Pandan%2C%20Belitung&output=embed"
+              width="100%" height="260" style="border:0; display:block;" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Pesona Belitung</p>
+          <p class="footer__desc">
+            Agen perjalanan lokal yang membantu wisatawan menjelajahi keindahan Pulau Belitung
+            dengan aman, nyaman, dan penuh cerita.
+          </p>
+          <div class="footer__social" style="margin-top:1.25rem;">
+            <a href="https://instagram.com" aria-label="Instagram Pesona Belitung" target="_blank" rel="noopener">IG</a>
+            <a href="https://facebook.com" aria-label="Facebook Pesona Belitung" target="_blank" rel="noopener">FB</a>
+            <a href="https://wa.me/6281234567890" aria-label="WhatsApp Pesona Belitung" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__heading">Navigasi</p>
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="reservasi.html">Reservasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__heading">Kontak</p>
+          <ul class="footer__links">
+            <li><a href="mailto:halo@pesonabelitung.id">halo@pesonabelitung.id</a></li>
+            <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+            <li><a href="kontak.html">Kirim Pesan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Pesona Belitung Tour. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan &hearts; untuk Final Project Front-End</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

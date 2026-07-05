@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservasi | Pesona Belitung</title>
+  <meta name="description" content="Amankan jadwal ekspedisimu ke Pulau Belitung — isi form reservasi dan pilih rute ekspedisi favoritmu." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__brand-mark" aria-hidden="true"></span>
+        Pesona Belitung
+      </a>
+
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="destinasi.html">Destinasi</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="reservasi.html">Reservasi</a>
+        <a href="kontak.html" class="navbar__cta">Kontak</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO HALAMAN ===================== -->
+  <section class="section" style="padding-block: var(--space-xl) var(--space-md); text-align:center;">
+    <div class="container">
+      <p class="eyebrow" style="justify-content:center;">Amankan Jadwalmu</p>
+      <h1 class="section-title">Reservasi Ekspedisi</h1>
+      <p class="section-lead" style="margin-inline:auto;">
+        Pilih rute ekspedisi favoritmu dan biarkan tim lokal kami menyiapkan perjalanan tak terlupakan
+        di Pulau Belitung.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== CARD FORM RESERVASI ===================== -->
+  <div class="container reservation-wrap">
+    <div class="reservation-card">
+      <form id="reservation-form" class="form" novalidate>
+
+        <div class="form-field">
+          <label for="res-name">Nama Penjelajah</label>
+          <input type="text" id="res-name" name="res-name" placeholder="Masukkan nama lengkap Anda" autocomplete="name" />
+          <span class="form-field__error">Nama wajib diisi.</span>
+        </div>
+
+        <div class="form-field">
+          <label for="res-email">Alamat Email</label>
+          <input type="email" id="res-email" name="res-email" placeholder="email@domain.com" autocomplete="email" />
+          <span class="form-field__error">Masukkan alamat email yang valid.</span>
+        </div>
+
+        <div class="form-field">
+          <label for="res-route">Pilih Rute Ekspedisi (Hidden Gem)</label>
+          <select id="res-route" name="res-route">
+            <option value="">-- Pilih Jalur --</option>
+            <optgroup label="Destinasi Populer">
+              <option value="tanjung-tinggi">Pantai Tanjung Tinggi — Batu Granit Raksasa</option>
+              <option value="pulau-lengkuas">Pulau Lengkuas — Mercusuar Tua</option>
+              <option value="danau-kaolin">Danau Kaolin — Danau Biru Toska</option>
+              <option value="tanjung-kelayang">Tanjung Kelayang — Titik Island Hopping</option>
+              <option value="pulau-kepayang">Pulau Kepayang — Snorkeling &amp; Penyu</option>
+            </optgroup>
+            <optgroup label="Paket Tour">
+              <option value="island-hopping-reguler">Island Hopping Reguler (1 Hari) — Rp 350.000</option>
+              <option value="sunrise-sunset">Sunrise &amp; Sunset Trip (1 Hari) — Rp 550.000</option>
+              <option value="explore-2d1n">Explore Belitung 2D1N — Rp 1.250.000</option>
+              <option value="heritage-3d2n">Belitung Heritage Trip 3D2N — Rp 1.950.000</option>
+              <option value="private-family">Private Family Trip 3D2N — Rp 3.200.000</option>
+            </optgroup>
+          </select>
+          <span class="form-field__error">Pilih salah satu rute ekspedisi.</span>
+        </div>
+
+        <div class="form-field form-field--textarea">
+          <label for="res-message">Pesan Khusus Keberangkatan</label>
+          <textarea id="res-message" name="res-message" placeholder="Misal: Saya ingin berangkat bulan depan dengan 4 orang teman..."></textarea>
+          <button type="button" class="reservation-card__hint" title="Tips: sertakan jumlah peserta &amp; tanggal keberangkatan" aria-label="Tips pengisian pesan">
+            &#128161;
+          </button>
+        </div>
+
+        <div class="form-status" role="alert"></div>
+
+        <button type="submit" class="btn btn--primary">Amankan Jadwal Ekspedisi</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Pesona Belitung</p>
+          <p class="footer__desc">
+            Agen perjalanan lokal yang membantu wisatawan menjelajahi keindahan Pulau Belitung
+            dengan aman, nyaman, dan penuh cerita.
+          </p>
+          <div class="footer__social" style="margin-top:1.25rem;">
+            <a href="https://instagram.com" aria-label="Instagram Pesona Belitung" target="_blank" rel="noopener">IG</a>
+            <a href="https://facebook.com" aria-label="Facebook Pesona Belitung" target="_blank" rel="noopener">FB</a>
+            <a href="https://wa.me/6281234567890" aria-label="WhatsApp Pesona Belitung" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__heading">Navigasi</p>
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="reservasi.html">Reservasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__heading">Kontak</p>
+          <ul class="footer__links">
+            <li><a href="mailto:halo@pesonabelitung.id">halo@pesonabelitung.id</a></li>
+            <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+            <li><a href="kontak.html">Kirim Pesan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Pesona Belitung Tour. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan &hearts; untuk Final Project Front-End</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

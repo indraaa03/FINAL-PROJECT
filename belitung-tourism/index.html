@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pesona Pulau Belitung | Beranda</title>
+  <meta name="description" content="Jelajahi pesona Pulau Belitung — pantai granit ikonik, laut turquoise, dan paket wisata terbaik bersama Pesona Belitung Tour." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <img src="logo_pkw.png" alt="Logo Pesona Belitung" class="navbar__brand-mark" />
+        Pesona Belitung
+      </a>
+
+      <nav class="navbar__links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="destinasi.html">Destinasi</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="reservasi.html">Reservasi</a>
+        <a href="kontak.html" class="navbar__cta">Kontak</a>
+      </nav>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <img
+      class="hero__bg"
+      src="https://img.tempo.co/indonesiana/images/all/2026/01/29/f202601292114051.jpeg"
+      alt="Batu granit raksasa di Pantai Tanjung Tinggi, Belitung, dengan air laut turquoise"
+    />
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <p class="eyebrow2" id="dynamic-greeting">Selamat datang, penjelajah!</p>
+      <h1 class="hero__title">Belitung, tempat batu granit raksasa bertemu <em>laut sebening kaca</em>.</h1>
+      <p class="hero__lead">
+        Dari deretan batu granit purba di Tanjung Tinggi, mercusuar tua di Pulau Lengkuas, hingga jejak sejarah timah dan lada —
+        Belitung menyimpan cerita yang jarang ditemukan di pulau lain di Indonesia.
+      </p>
+      <div class="hero__actions">
+        <a href="destinasi.html" class="btn btn--primary">Lihat Destinasi</a>
+        <a href="kontak.html" class="btn btn--outline" style="border-color:#fff;color:#fff;">Rencanakan Perjalanan</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== TENTANG SINGKAT ===================== -->
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Mengapa Belitung</p>
+      <h2 class="section-title">Pulau kecil dengan kejutan besar</h2>
+      <p class="section-lead">
+        Terletak di lepas pantai timur Sumatra, Belitung dulu dikenal lewat novel <em>Laskar Pelangi</em>.
+        Kini, pulau ini menjadi salah satu destinasi bahari unggulan Indonesia berkat gugusan batu granit raksasa,
+        pantai berpasir putih, dan puluhan pulau kecil yang bisa disinggahi dalam satu hari island hopping.
+      </p>
+
+      <div class="grid grid--3" style="margin-top:2.5rem;">
+        <div class="card">
+          <div class="card__body">
+            <p class="card__tag">01 · Bahari</p>
+            <h3 class="card__title">Island Hopping</h3>
+            <p class="card__desc">Menjelajahi Pulau Lengkuas, Kepayang, dan Batu Berlayar dengan perahu nelayan lokal.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__body">
+            <p class="card__tag">02 · Budaya</p>
+            <h3 class="card__title">Jejak Laskar Pelangi</h3>
+            <p class="card__desc">Mengunjungi museum kata dan replika sekolah yang menginspirasi novel legendaris itu.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card__body">
+            <p class="card__tag">03 · Kuliner</p>
+            <h3 class="card__title">Gangan & Mie Belitung</h3>
+            <p class="card__desc">Mencicipi kuliner khas dengan cita rasa rempah dan hasil laut segar khas pesisir timur.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== VIDEO ===================== -->
+  <section class="section" style="background:var(--ocean-deep); color:var(--white);">
+    <div class="container">
+      <p class="eyebrow2">Lihat Sekilas</p>
+      <h2 class="section-title" style="color:var(--white);">Belitung dalam gerak</h2>
+      <p class="section-lead" style="color:rgba(255,255,255,0.75); margin-bottom:2rem;">
+        Tonton cuplikan singkat keindahan alam Belitung sebelum kamu memutuskan destinasi mana yang wajib disinggahi.
+      </p>
+
+      <div style="border-radius:var(--radius-lg); overflow:hidden; box-shadow:var(--shadow-strong); aspect-ratio:16/9; max-width:900px;">
+        <video
+          controls
+          poster="https://www.opentripbelitung.com/admnew/assets/asap/pages/setting/galery/images/17/200509172508_pantai-tanjung-tinggi-belitung_2.jpg"
+          style="width:100%; height:100%; object-fit:cover;">
+          <source src="belitung.mp4" type="video/mp4" />
+          Browser Anda tidak mendukung elemen video. Anda tetap bisa
+          <a href="https://www.youtube.com/results?search_query=keindahan+alam+pulau+belitung" style="color:var(--turquoise);">menonton cuplikan alam Belitung di YouTube</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== CTA PENUTUP ===================== -->
+  <section class="section" style="padding-block:var(--space-xl);">
+    <div class="container" style="text-align:center;">
+      <h2 class="section-title">Siap menjelajahi Belitung?</h2>
+      <p class="section-lead" style="margin-inline:auto;">
+        Konsultasikan rencana perjalananmu bersama tim lokal kami dan dapatkan rekomendasi paket tour terbaik.
+      </p>
+      <div class="hero__actions" style="justify-content:center; margin-top:1.5rem;">
+        <a href="kontak.html" class="btn btn--primary">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Pesona Belitung</p>
+          <p class="footer__desc">
+            Agen perjalanan lokal yang membantu wisatawan menjelajahi keindahan Pulau Belitung
+            dengan aman, nyaman, dan penuh cerita.
+          </p>
+          <div class="footer__social" style="margin-top:1.25rem;">
+            <a href="https://instagram.com" aria-label="Instagram Pesona Belitung" target="_blank" rel="noopener">IG</a>
+            <a href="https://facebook.com" aria-label="Facebook Pesona Belitung" target="_blank" rel="noopener">FB</a>
+            <a href="https://wa.me/6281234567890" aria-label="WhatsApp Pesona Belitung" target="_blank" rel="noopener">WA</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__heading">Navigasi</p>
+          <ul class="footer__links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="tentang.html">Tentang Kami</a></li>
+            <li><a href="reservasi.html">Reservasi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__heading">Kontak</p>
+          <ul class="footer__links">
+            <li><a href="mailto:halo@pesonabelitung.id">Pkw@pesonabelitung.id</a></li>
+            <li><a href="tel:+6281234567890">+62 889-0208-1793</a></li>
+            <li><a href="kontak.html">Kirim Pesan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Pesona Belitung Tour. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan &hearts; untuk Final Project Front-End</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
